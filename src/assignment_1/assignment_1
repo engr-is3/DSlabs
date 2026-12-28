@@ -1,0 +1,80 @@
+Theoretical Question:
+What are the differences between Singly Linked List, Circular Linked List, and Doubly Linked List in the following aspects: Uses, Pros, and Cons?
+
+1. Singly Linked List
+
+Uses:
+
+Stacks and Queues.
+
+Hash table chaining.
+
+Simple lists where we only move forward.
+
+Pros:
+
+Uses less memory (one pointer per node).
+
+Easy to implement.
+
+Fast insert and delete at the head.
+
+Cons:
+
+Can only move forward.
+
+Deleting a node needs finding the previous node.
+
+No random access.
+
+2. Circular Linked List
+
+Uses:
+
+CPU Round-Robin scheduling.
+
+Turn-based games.
+
+Repeating playlists.
+
+Pros:
+
+Can start from any node to visit all nodes.
+
+Good for repeating tasks.
+
+Last node connects back to head.
+
+Cons:
+
+Can cause infinite loops if not careful.
+
+Harder to insert/delete because tail points to head.
+
+No random access.
+
+3. Doubly Linked List
+
+Uses:
+
+Browser Back and Forward.
+
+Undo and Redo.
+
+LRU Cache and Deques.
+
+Pros:
+
+Can move forward and backward.
+
+Easy to delete a node if we have its pointer.
+
+Easy to insert before or after a node.
+
+Cons:
+
+Uses more memory (two pointers per node).
+
+More pointer updates on insert/delete.
+
+Slightly harder to code.

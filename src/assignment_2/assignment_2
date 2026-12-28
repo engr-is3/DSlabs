@@ -1,0 +1,17 @@
+Theoretical Question:What is the differences between Adjacency List and Adjacency Matrix representation of Graph?
+
+Space Complexity:
+Adjacency List: O(V + E)
+Adjacency Matrix:O(V^2)
+
+Check Edge (u, v):
+Adjacency List: O(degree(u))
+Adjacency Matrix: O(1)
+
+Iterate Neighbors of u:
+Adjacency List:  O(degree(u))
+Adjacency Matrix: O(V)
+
+Best For:
+Adjacency List: Sparse graphs
+Adjacency Matrix: Dense graphs
